@@ -78,7 +78,9 @@ export function HomepageDynamicSections({
           section.description?.trim() ===
           "Bài viết chia sẻ, video nhập hàng và xuất hàng."
             ? null
-            : section.description;
+            : section.description?.trim() === "Sàn Gỗ Tự Nhiên"
+              ? "Sàn Gỗ Tự Nhiên và Sàn Gỗ Kĩ Thuật"
+              : section.description;
         if (section.type === "FEATURED_CATEGORIES") {
           const categories = section.items
             .map((item) => item.category)
