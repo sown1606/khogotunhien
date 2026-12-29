@@ -3,6 +3,7 @@ import { Be_Vietnam_Pro, Noto_Serif } from "next/font/google";
 import "./globals.css";
 
 import { AppProviders } from "@/components/layout/providers";
+import { GoogleAnalytics } from "@/components/analytics/google-analytics";
 import { getSiteMetadataBase } from "@/lib/env";
 import { getSiteSettings } from "@/lib/queries";
 
@@ -62,7 +63,7 @@ export async function generateMetadata(): Promise<Metadata> {
   } catch {
     return {
       metadataBase: getSiteMetadataBase(),
-      title: "ĐẠI THIÊN PHÚ WOOD | Tinh hoa của gia đình Việt",
+      title: "Đạt Thiên Phú Wood",
       description:
         "Sản phẩm gỗ cao cấp và giải pháp gia công theo yêu cầu cho gia đình Việt.",
       icons: {
@@ -87,6 +88,7 @@ export default function RootLayout({
   return (
     <html lang="vi">
       <body className={`${beVietnamPro.variable} ${notoSerif.variable} antialiased`}>
+        <GoogleAnalytics />
         <AppProviders>{children}</AppProviders>
       </body>
     </html>
