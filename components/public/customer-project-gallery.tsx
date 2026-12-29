@@ -16,7 +16,7 @@ type CustomerProjectGalleryItem = {
 
 type CustomerProjectGalleryProps = {
   description: string | null;
-  eyebrow: string;
+  eyebrow?: string;
   items: CustomerProjectGalleryItem[];
   title: string;
 };
