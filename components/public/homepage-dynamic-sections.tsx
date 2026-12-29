@@ -162,7 +162,6 @@ export function HomepageDynamicSections({
           return (
             <CustomerProjectGallery
               key={section.id}
-              eyebrow={t(locale, "Không gian thực tế", "Real spaces")}
               title={section.title}
               description={sectionDescription}
               items={items}
@@ -173,7 +172,6 @@ export function HomepageDynamicSections({
         return (
           <section key={section.id}>
             <SectionHeading
-              eyebrow={section.type === "PROMOTIONAL" ? t(locale, "Nổi bật", "Highlights") : t(locale, "Tuyển chọn", "Curated")}
               title={section.title}
               description={sectionDescription}
               locale={locale}

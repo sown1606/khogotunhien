@@ -25,7 +25,6 @@ export function CategoryStrip({ title, description, categories, href, locale = "
   return (
     <section>
       <SectionHeading
-        eyebrow={t(locale, "Khám phá vật liệu", "Discover materials")}
         title={title}
         description={description}
         href={href}
