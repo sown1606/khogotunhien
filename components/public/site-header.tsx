@@ -45,6 +45,7 @@ export function SiteHeader({
   const navigationItems = [
     { href: withLocalePath(locale, "/products"), label: t(locale, "Sản phẩm", "Products") },
     { href: withLocalePath(locale, "/categories"), label: t(locale, "Danh mục", "Categories") },
+    ...(locale === "vi" ? [{ href: "/bai-viet", label: "Bài viết" }] : []),
     { href: withLocalePath(locale, "/about"), label: t(locale, "Giới thiệu", "About") },
     { href: withLocalePath(locale, "/contact"), label: t(locale, "Liên hệ", "Contact") },
   ];

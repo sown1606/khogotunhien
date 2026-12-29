@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 
 import { getSiteUrl } from "@/lib/env";
+import { articles } from "@/lib/articles";
 import { getCategories, getProducts } from "@/lib/queries";
 
 const BASE_URL = getSiteUrl();
@@ -105,5 +106,20 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     },
   ]);
 
-  return [...staticRoutes, ...categoryRoutes, ...productRoutes];
+  const articleRoutes: MetadataRoute.Sitemap = [
+    {
+      url: `${BASE_URL}/bai-viet`,
+      lastModified: new Date(),
+      changeFrequency: "weekly",
+      priority: 0.8,
+    },
+    ...articles.map((article) => ({
+      url: `${BASE_URL}/bai-viet/${article.slug}`,
+      lastModified: new Date(article.date),
+      changeFrequency: "monthly" as const,
+      priority: 0.7,
+    })),
+  ];
+
+  return [...staticRoutes, ...articleRoutes, ...categoryRoutes, ...productRoutes];
 }
