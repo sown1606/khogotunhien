@@ -37,7 +37,6 @@ export function ProductStrip({
   return (
     <section>
       <SectionHeading
-        eyebrow={t(locale, "Bộ sưu tập gỗ", "Wood showcase")}
         title={title}
         description={description}
         href={href}
