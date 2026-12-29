@@ -43,7 +43,7 @@ export function SiteFooter({
             alt={companyName}
             width={920}
             height={260}
-            className="h-10 w-auto max-w-[260px] object-contain"
+            className="h-20 w-auto max-w-[420px] object-contain"
           />
           <p className="text-3xl font-semibold leading-none text-[var(--wood-900)]">{companyName}</p>
           <p className="max-w-lg text-sm text-stone-700">
