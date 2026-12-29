@@ -36,6 +36,9 @@ export async function generateMetadata(): Promise<Metadata> {
 
     return {
       metadataBase,
+      verification: {
+        google: "4szF0BbUGGAaF4vZCFRMgSK5gk55HCFzBmZTIq4a738",
+      },
       title,
       description,
       keywords,
@@ -63,6 +66,9 @@ export async function generateMetadata(): Promise<Metadata> {
   } catch {
     return {
       metadataBase: getSiteMetadataBase(),
+      verification: {
+        google: "4szF0BbUGGAaF4vZCFRMgSK5gk55HCFzBmZTIq4a738",
+      },
       title: "Đạt Thiên Phú Wood",
       description:
         "Sản phẩm gỗ cao cấp và giải pháp gia công theo yêu cầu cho gia đình Việt.",
