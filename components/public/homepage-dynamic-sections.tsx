@@ -74,6 +74,11 @@ export function HomepageDynamicSections({
   return (
     <>
       {sections.map((section) => {
+        const sectionDescription =
+          section.description?.trim() ===
+          "Bài viết chia sẻ, video nhập hàng và xuất hàng."
+            ? null
+            : section.description;
         if (section.type === "FEATURED_CATEGORIES") {
           const categories = section.items
             .map((item) => item.category)
@@ -87,7 +92,7 @@ export function HomepageDynamicSections({
             <CategoryStrip
               key={section.id}
               title={section.title}
-              description={section.description}
+              description={sectionDescription}
               categories={categories.map((category) => ({ ...category }))}
               href={withLocalePath(locale, "/categories")}
               locale={locale}
@@ -108,7 +113,7 @@ export function HomepageDynamicSections({
             <ProductStrip
               key={section.id}
               title={section.title}
-              description={section.description}
+              description={sectionDescription}
               products={products.map((product) => ({ ...product }))}
               phoneNumber={phoneNumber}
               zaloLink={zaloLink}
@@ -159,7 +164,7 @@ export function HomepageDynamicSections({
               key={section.id}
               eyebrow={t(locale, "Không gian thực tế", "Real spaces")}
               title={section.title}
-              description={section.description}
+              description={sectionDescription}
               items={items}
             />
           );
@@ -170,7 +175,7 @@ export function HomepageDynamicSections({
             <SectionHeading
               eyebrow={section.type === "PROMOTIONAL" ? t(locale, "Nổi bật", "Highlights") : t(locale, "Tuyển chọn", "Curated")}
               title={section.title}
-              description={section.description}
+              description={sectionDescription}
               locale={locale}
             />
             <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
