@@ -23,6 +23,15 @@ export function ArticleContent({ content }: { content: string }) {
         if (lines[0].startsWith("### "))
           return <h3 key={i} className="pt-2 text-2xl leading-snug text-stone-900">{inline(lines[0].slice(4))}</h3>;
         if (lines[0].trim() === "---") return <hr key={i} className="border-stone-200" />;
+        const img = lines[0].trim().match(/^!\[([^\]]*)\]\((\/[^)\s]+)\)$/);
+        if (img)
+          return (
+            <figure key={i} className="space-y-2">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={img[2]} alt={img[1]} loading="lazy" className="w-full rounded-xl" />
+              {img[1] ? <figcaption className="text-center text-sm text-stone-500">{img[1]}</figcaption> : null}
+            </figure>
+          );
         if (lines.every((l) => l.trim().startsWith("|"))) {
           const rows = lines.filter((l) => !/^\|[\s:|-]+\|$/.test(l.trim()));
           return (
