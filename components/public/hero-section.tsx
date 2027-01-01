@@ -61,8 +61,8 @@ export function HeroSection({
             className="max-w-2xl"
             placeholder={t(
               locale,
-              "Tìm mẫu gỗ, slab, bàn console, panel trang trí...",
-              "Search wood slabs, console tables, wall panels...",
+              "Tìm kiếm sản phẩm gỗ",
+              "Search wood products",
             )}
           />
 
