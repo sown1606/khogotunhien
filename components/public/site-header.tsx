@@ -35,7 +35,6 @@ export function SiteHeader({
   logoUrl,
   phoneNumber,
   zaloLink,
-  categories,
   musicTracks = [],
   locale = "vi",
 }: SiteHeaderProps) {
@@ -255,23 +254,6 @@ export function SiteHeader({
                 ) : null}
               </div>
 
-              <div className="mt-8">
-                <p className="mb-3 text-xs font-semibold uppercase tracking-[0.14em] text-stone-500">
-                  {t(locale, "Khám phá vật liệu", "Browse materials")}
-                </p>
-                <div className="grid gap-2">
-                  {categories.slice(0, 8).map((category) => (
-                    <Link
-                      key={category.id}
-                      href={withLocalePath(locale, `/categories/${category.slug}`)}
-                      className="rounded-lg border border-stone-300 bg-white px-3 py-2 text-sm text-stone-700"
-                      onClick={() => setMenuOpen(false)}
-                    >
-                      {category.name}
-                    </Link>
-                  ))}
-                </div>
-              </div>
             </motion.aside>
           </motion.div>
         ) : null}
