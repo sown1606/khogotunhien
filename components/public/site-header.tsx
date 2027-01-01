@@ -86,7 +86,7 @@ export function SiteHeader({
                   alt=""
                   width={920}
                   height={260}
-                  className="logo-flip-vertical absolute inset-0 h-full w-full object-contain [clip-path:inset(0_0_26%_0)]"
+                  className="logo-flip-horizontal absolute inset-0 h-full w-full object-contain [clip-path:inset(0_0_26%_0)]"
                   priority
                   unoptimized
                 />

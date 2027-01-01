@@ -90,18 +90,18 @@ h4 {
   }
 }
 
-/* Logo header: chữ DTP lật dọc trên dưới 3D, Đạt Thiên Phú đứng yên */
-@keyframes logo-flip-vertical {
-  from { transform: rotateX(0deg); }
-  to { transform: rotateX(360deg); }
+/* Logo header: chữ DTP xoay ngang trái phải 3D, Đạt Thiên Phú đứng yên */
+@keyframes logo-flip-horizontal {
+  from { transform: rotateY(0deg); }
+  to { transform: rotateY(360deg); }
 }
-.logo-flip-vertical {
-  animation: logo-flip-vertical 4s linear infinite;
-  /* Tâm lật nằm giữa phần DTP (74% phía trên của logo) để lật tại chỗ, không đè chữ dưới */
+.logo-flip-horizontal {
+  animation: logo-flip-horizontal 4s linear infinite;
+  /* Xoay quanh trục dọc giữa phần DTP, tại chỗ, không đè chữ dưới */
   transform-origin: center 37%;
   transform-style: preserve-3d;
   will-change: transform;
 }
 @media (prefers-reduced-motion: reduce) {
-  .logo-flip-vertical { animation: none; }
+  .logo-flip-horizontal { animation: none; }
 }
