@@ -26,7 +26,7 @@ export default function ArticlesPage() {
             <Card className="h-full transition-shadow group-hover:shadow-lg">
               <CardContent className="space-y-3 p-6">
                 <p className="text-xs font-semibold uppercase tracking-[0.14em] text-stone-500">
-                  29/12/2026
+                  {article.date.split("-").reverse().join("/")}
                 </p>
                 <h2 className="text-2xl leading-snug text-stone-900 group-hover:text-amber-900">
                   {article.title}

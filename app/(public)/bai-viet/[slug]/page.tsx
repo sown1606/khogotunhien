@@ -42,7 +42,7 @@ export default async function ArticlePage({
           ← Tất cả bài viết
         </Link>
         <h1 className="text-4xl leading-tight text-stone-900 md:text-5xl">{article.title}</h1>
-        <p className="text-sm text-stone-500">Đạt Thiên Phú Wood · 29/12/2026</p>
+        <p className="text-sm text-stone-500">Đạt Thiên Phú Wood · {article.date.split("-").reverse().join("/")}</p>
       </div>
       <Card>
         <CardContent className="p-6 md:p-10">
