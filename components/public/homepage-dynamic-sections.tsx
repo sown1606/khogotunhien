@@ -85,7 +85,7 @@ export function HomepageDynamicSections({
           return (
             <section key={section.id}>
               <SectionHeading title={section.title} description={sectionDescription} locale={locale} />
-              <div className="mx-auto grid w-full max-w-4xl justify-items-center gap-4 sm:grid-cols-2 lg:grid-cols-3">
+              <div className="mx-auto grid w-full max-w-6xl justify-items-center gap-4 sm:grid-cols-2 lg:grid-cols-3">
                 <div className="w-full max-w-sm overflow-hidden rounded-2xl border border-stone-200 bg-white shadow-[0_12px_24px_-20px_rgba(77,50,31,0.45)]">
                   <div className="relative aspect-[9/16]">
                     <iframe
@@ -137,6 +137,19 @@ export function HomepageDynamicSections({
                     />
                   </div>
                   <h3 className="p-4 text-center text-base font-semibold">Gỗ Xoan - Công trình nhà phố tại Bình Dương</h3>
+                </div>
+                <div className="w-full max-w-sm overflow-hidden rounded-2xl border border-stone-200 bg-white shadow-[0_12px_24px_-20px_rgba(77,50,31,0.45)]">
+                  <div className="relative aspect-[9/16]">
+                    <iframe
+                      src="https://www.youtube.com/embed/34sw-FoanGQ"
+                      title="Sàn gõ đỏ Nam Phi"
+                      className="absolute inset-0 h-full w-full"
+                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                      allowFullScreen
+                      loading="lazy"
+                    />
+                  </div>
+                  <h3 className="p-4 text-center text-base font-semibold">Sàn gõ đỏ Nam Phi</h3>
                 </div>
               </div>
             </section>
