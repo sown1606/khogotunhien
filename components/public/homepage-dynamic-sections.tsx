@@ -85,18 +85,33 @@ export function HomepageDynamicSections({
           return (
             <section key={section.id}>
               <SectionHeading title={section.title} description={sectionDescription} locale={locale} />
-              <div className="mx-auto w-full max-w-sm overflow-hidden rounded-2xl border border-stone-200 bg-white shadow-[0_12px_24px_-20px_rgba(77,50,31,0.45)]">
-                <div className="relative aspect-[9/16]">
-                  <iframe
-                    src="https://www.youtube.com/embed/owU9_ISji5I"
-                    title="Trần gỗ Teak Lào"
-                    className="absolute inset-0 h-full w-full"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                    allowFullScreen
-                    loading="lazy"
-                  />
+              <div className="mx-auto grid w-full max-w-2xl justify-items-center gap-4 sm:grid-cols-2">
+                <div className="w-full max-w-sm overflow-hidden rounded-2xl border border-stone-200 bg-white shadow-[0_12px_24px_-20px_rgba(77,50,31,0.45)]">
+                  <div className="relative aspect-[9/16]">
+                    <iframe
+                      src="https://www.youtube.com/embed/owU9_ISji5I"
+                      title="Trần gỗ Teak Lào"
+                      className="absolute inset-0 h-full w-full"
+                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                      allowFullScreen
+                      loading="lazy"
+                    />
+                  </div>
+                  <h3 className="p-4 text-center text-base font-semibold">Trần gỗ Teak Lào</h3>
                 </div>
-                <h3 className="p-4 text-center text-base font-semibold">Trần gỗ Teak Lào</h3>
+                <div className="w-full max-w-sm overflow-hidden rounded-2xl border border-stone-200 bg-white shadow-[0_12px_24px_-20px_rgba(77,50,31,0.45)]">
+                  <div className="relative aspect-[9/16]">
+                    <iframe
+                      src="https://www.youtube.com/embed/bsVCZbop2pQ"
+                      title="Sàn gỗ Chiêu Liêu"
+                      className="absolute inset-0 h-full w-full"
+                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                      allowFullScreen
+                      loading="lazy"
+                    />
+                  </div>
+                  <h3 className="p-4 text-center text-base font-semibold">Sàn gỗ Chiêu Liêu</h3>
+                </div>
               </div>
             </section>
           );
