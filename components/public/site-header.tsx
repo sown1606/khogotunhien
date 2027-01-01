@@ -80,13 +80,13 @@ export function SiteHeader({
         <div className="mx-auto max-w-[1520px] px-4 py-3 lg:px-8">
           <div className="flex items-center gap-3 lg:gap-6">
             <Link href={withLocalePath(locale, "/")} className="flex shrink-0 items-center gap-2">
-              <span className="relative block h-9 w-[74px] shrink-0 sm:h-10 sm:w-[82px]" role="img" aria-label={companyName}>
+              <span className="relative block h-9 w-[74px] shrink-0 [perspective:400px] sm:h-10 sm:w-[82px]" role="img" aria-label={companyName}>
                 <Image
                   src={logoUrl || "/brand/logo-horizontal.svg"}
                   alt=""
                   width={920}
                   height={260}
-                  className="logo-sway absolute inset-0 h-full w-full object-contain [clip-path:inset(0_0_26%_0)]"
+                  className="logo-flip-vertical absolute inset-0 h-full w-full object-contain [clip-path:inset(0_0_26%_0)]"
                   priority
                   unoptimized
                 />
