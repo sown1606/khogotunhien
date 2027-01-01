@@ -89,3 +89,16 @@ h4 {
     scroll-behavior: auto !important;
   }
 }
+
+/* Logo header xoay nhẹ */
+@keyframes logo-sway {
+  from { transform: rotate(-4deg); }
+  to { transform: rotate(4deg); }
+}
+.logo-sway {
+  animation: logo-sway 3s ease-in-out infinite alternate;
+  transform-origin: center;
+}
+@media (prefers-reduced-motion: reduce) {
+  .logo-sway { animation: none; }
+}

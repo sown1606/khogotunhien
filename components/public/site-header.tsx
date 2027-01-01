@@ -81,15 +81,26 @@ export function SiteHeader({
         <div className="mx-auto max-w-[1520px] px-4 py-3 lg:px-8">
           <div className="flex items-center gap-3 lg:gap-6">
             <Link href={withLocalePath(locale, "/")} className="flex shrink-0 items-center gap-2">
-              <Image
-                src={logoUrl || "/brand/logo-horizontal.svg"}
-                alt={companyName}
-                width={920}
-                height={260}
-                className="h-9 w-auto max-w-[230px] object-contain sm:h-10 sm:max-w-[280px]"
-                priority
-                unoptimized
-              />
+              <span className="relative block h-9 w-[74px] shrink-0 sm:h-10 sm:w-[82px]" role="img" aria-label={companyName}>
+                <Image
+                  src={logoUrl || "/brand/logo-horizontal.svg"}
+                  alt=""
+                  width={920}
+                  height={260}
+                  className="logo-sway absolute inset-0 h-full w-full object-contain [clip-path:inset(0_0_26%_0)]"
+                  priority
+                  unoptimized
+                />
+                <Image
+                  src={logoUrl || "/brand/logo-horizontal.svg"}
+                  alt=""
+                  width={920}
+                  height={260}
+                  className="absolute inset-0 h-full w-full object-contain [clip-path:inset(74%_0_0_0)]"
+                  priority
+                  unoptimized
+                />
+              </span>
             </Link>
 
             <div className="hidden flex-1 lg:block">
