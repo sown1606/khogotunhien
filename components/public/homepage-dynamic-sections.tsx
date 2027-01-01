@@ -81,6 +81,26 @@ export function HomepageDynamicSections({
             : section.description?.trim() === "Sàn Gỗ Tự Nhiên"
               ? "Sàn Gỗ Tự Nhiên và Sàn Gỗ Kĩ Thuật"
               : section.description;
+        if (section.title.trim().toLowerCase() === "chia sẻ") {
+          return (
+            <section key={section.id}>
+              <SectionHeading title={section.title} description={sectionDescription} locale={locale} />
+              <div className="mx-auto w-full max-w-sm overflow-hidden rounded-2xl border border-stone-200 bg-white shadow-[0_12px_24px_-20px_rgba(77,50,31,0.45)]">
+                <div className="relative aspect-[9/16]">
+                  <iframe
+                    src="https://www.youtube.com/embed/owU9_ISji5I"
+                    title="Trần gỗ Teak Lào"
+                    className="absolute inset-0 h-full w-full"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    allowFullScreen
+                    loading="lazy"
+                  />
+                </div>
+                <h3 className="p-4 text-center text-base font-semibold">Trần gỗ Teak Lào</h3>
+              </div>
+            </section>
+          );
+        }
         if (section.type === "FEATURED_CATEGORIES") {
           const categories = section.items
             .map((item) => item.category)
