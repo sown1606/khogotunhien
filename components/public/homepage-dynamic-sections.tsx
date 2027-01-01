@@ -227,9 +227,7 @@ export function HomepageDynamicSections({
                     <div className="space-y-2 p-4">
                       {section.type === "PROMOTIONAL" ? (
                         <Badge variant="warning">{t(locale, "Khuyến nghị", "Promotional")}</Badge>
-                      ) : (
-                        <Badge variant="outline">{t(locale, "Bộ sưu tập", "Collection")}</Badge>
-                      )}
+                      ) : null}
                       <h3 className="text-xl font-semibold text-stone-900">{title}</h3>
                       <p className="line-clamp-2 text-sm text-stone-600">{description}</p>
                     </div>

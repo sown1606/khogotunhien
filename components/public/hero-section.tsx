@@ -4,7 +4,6 @@ import { motion } from "framer-motion";
 import Image from "next/image";
 import { Sparkles } from "lucide-react";
 
-import { SearchInput } from "@/components/public/search-input";
 import { type Locale, t } from "@/lib/i18n";
 
 type HeroSectionProps = {
@@ -56,15 +55,6 @@ export function HeroSection({
               )}
           </p>
 
-          <SearchInput
-            locale={locale}
-            className="max-w-2xl"
-            placeholder={t(
-              locale,
-              "Tìm mẫu gỗ, slab, bàn console, panel trang trí...",
-              "Search wood slabs, console tables, wall panels...",
-            )}
-          />
 
         </motion.div>
 

@@ -35,7 +35,6 @@ export function SiteHeader({
   logoUrl,
   phoneNumber,
   zaloLink,
-  categories,
   musicTracks = [],
   locale = "vi",
 }: SiteHeaderProps) {
@@ -81,15 +80,26 @@ export function SiteHeader({
         <div className="mx-auto max-w-[1520px] px-4 py-3 lg:px-8">
           <div className="flex items-center gap-3 lg:gap-6">
             <Link href={withLocalePath(locale, "/")} className="flex shrink-0 items-center gap-2">
-              <Image
-                src={logoUrl || "/brand/logo-horizontal.svg"}
-                alt={companyName}
-                width={920}
-                height={260}
-                className="h-9 w-auto max-w-[230px] object-contain sm:h-10 sm:max-w-[280px]"
-                priority
-                unoptimized
-              />
+              <span className="relative block h-9 w-[74px] shrink-0 [perspective:400px] sm:h-10 sm:w-[82px]" role="img" aria-label={companyName}>
+                <Image
+                  src={logoUrl || "/brand/logo-horizontal.svg"}
+                  alt=""
+                  width={920}
+                  height={260}
+                  className="logo-flip-horizontal absolute inset-0 h-full w-full object-contain [clip-path:inset(0_0_26%_0)]"
+                  priority
+                  unoptimized
+                />
+                <Image
+                  src={logoUrl || "/brand/logo-horizontal.svg"}
+                  alt=""
+                  width={920}
+                  height={260}
+                  className="absolute inset-0 h-full w-full object-contain [clip-path:inset(74%_0_0_0)]"
+                  priority
+                  unoptimized
+                />
+              </span>
             </Link>
 
             <div className="hidden flex-1 lg:block">
@@ -244,23 +254,6 @@ export function SiteHeader({
                 ) : null}
               </div>
 
-              <div className="mt-8">
-                <p className="mb-3 text-xs font-semibold uppercase tracking-[0.14em] text-stone-500">
-                  {t(locale, "Khám phá vật liệu", "Browse materials")}
-                </p>
-                <div className="grid gap-2">
-                  {categories.slice(0, 8).map((category) => (
-                    <Link
-                      key={category.id}
-                      href={withLocalePath(locale, `/categories/${category.slug}`)}
-                      className="rounded-lg border border-stone-300 bg-white px-3 py-2 text-sm text-stone-700"
-                      onClick={() => setMenuOpen(false)}
-                    >
-                      {category.name}
-                    </Link>
-                  ))}
-                </div>
-              </div>
             </motion.aside>
           </motion.div>
         ) : null}
