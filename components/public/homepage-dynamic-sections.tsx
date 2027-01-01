@@ -138,6 +138,19 @@ export function HomepageDynamicSections({
                   </div>
                   <h3 className="p-4 text-center text-base font-semibold">Gỗ Xoan - Công trình nhà phố tại Bình Dương</h3>
                 </div>
+                <div className="w-full max-w-sm overflow-hidden rounded-2xl border border-stone-200 bg-white shadow-[0_12px_24px_-20px_rgba(77,50,31,0.45)]">
+                  <div className="relative aspect-[9/16]">
+                    <iframe
+                      src="https://www.youtube.com/embed/MNdXdmZ78aQ"
+                      title="Sàn gỗ căm xe Lào"
+                      className="absolute inset-0 h-full w-full"
+                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                      allowFullScreen
+                      loading="lazy"
+                    />
+                  </div>
+                  <h3 className="p-4 text-center text-base font-semibold">Sàn gỗ căm xe Lào</h3>
+                </div>
               </div>
             </section>
           );
