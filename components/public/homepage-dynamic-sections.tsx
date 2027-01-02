@@ -65,6 +65,13 @@ function isCustomerProjectGallery(section: HomepageSectionWithItems) {
   );
 }
 
+
+function isShareSection(section: HomepageSectionWithItems) {
+  const slug = section.slug.toLowerCase();
+  const title = section.title.toLowerCase();
+  return slug.includes("chia-se") || slug.includes("share") || title.includes("chia sẻ") || title.includes("chia se");
+}
+
 export function HomepageDynamicSections({
   sections,
   phoneNumber,
@@ -212,6 +219,9 @@ export function HomepageDynamicSections({
                   <Link
                     key={item.id}
                     href={href}
+                    data-ga-event={isShareSection(section) ? "click_share_card" : undefined}
+                    data-ga-title={isShareSection(section) ? title : undefined}
+                    data-ga-section={isShareSection(section) ? section.title : undefined}
                     className="group overflow-hidden rounded-2xl border border-stone-200 bg-white shadow-[0_12px_24px_-20px_rgba(77,50,31,0.45)]"
                   >
                     <div className="relative aspect-[5/3] overflow-hidden">
