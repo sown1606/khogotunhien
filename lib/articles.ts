@@ -2,6 +2,13 @@ export type Article = { slug: string; title: string; description: string; date: 
 
 export const articles: Article[] = [
   {
+    "slug": "san-go-soi-co-tot-khong",
+    "title": "Sàn Gỗ Sồi Có Tốt Không? Ưu Điểm Của Sàn Gỗ Sồi",
+    "description": "Sàn gỗ sồi màu sáng, vân đẹp, độ cứng tốt, dễ phối nội thất và giá vừa phải. Liệt kê ưu điểm và cách phân biệt loại A, loại AB.",
+    "date": "2027-01-02",
+    "content": "Sàn gỗ sồi được nhiều Anh Chị chọn vì màu sáng, vân đẹp, dễ phối nội thất. Dưới đây là những ưu điểm chính của sàn gỗ sồi để Anh Chị tham khảo trước khi chọn.\n\n![](/bai-viet/san-go-soi-co-tot-khong.jpg)\n\n## Ưu điểm của sàn gỗ sồi\n\n- **Màu sáng, nhà trông rộng hơn:** sồi có màu trắng kem đến vàng nhạt, hợp căn hộ, nhà phố, phòng khách và phòng ngủ.\n- **Vân gỗ đẹp, đều:** vân thẳng, rõ nét, lát diện tích lớn nhìn gọn và sạch.\n- **Độ cứng tốt:** đi lại hằng ngày thoải mái, ít trầy xước.\n- **Dễ phối nội thất:** hợp phong cách hiện đại, Bắc Âu, tối giản.\n- **Lên màu linh hoạt:** giữ màu tự nhiên hay làm màu theo yêu cầu đều đẹp.\n- **Đi lại êm chân:** sàn gỗ thật tạo cảm giác ấm, dễ chịu khi sinh hoạt.\n- **Giá vừa phải:** dễ tiếp cận, phù hợp nhiều ngân sách gia đình.\n\n## Sàn gỗ sồi loại AB là gì?\n\nLoại AB là trong cùng 1m² có cả thanh loại A và thanh loại B. Thanh A vân đẹp, ít khuyết điểm. Thanh B có mắt gỗ nên nhìn không đẹp bằng thanh A.\n\nLoại AB giá mềm hơn, độ cứng và tuổi thọ vẫn tốt. Anh Chị thích sàn đều đẹp, ít mắt gỗ thì chọn loại A. Muốn tiết kiệm và chấp nhận mắt gỗ tự nhiên thì chọn loại AB.\n\n![](/bai-viet/san-go-soi-cac-mau.jpg)\n\n## Lưu ý khi chọn sàn gỗ sồi\n\n- Hỏi rõ loại A hay AB.\n- Gỗ sấy đạt độ ẩm chuẩn 8–12%.\n- Chốt quy cách thanh và màu sơn trước khi đặt.\n- Tránh để nước đọng lâu trên sàn.\n\n## Câu hỏi thường gặp\n\n**Sàn gỗ sồi có tốt không?**\nTốt. Màu sáng, vân đẹp, độ cứng tốt, dễ phối nội thất và giá vừa phải.\n\n**Loại AB có bền kém loại A không?**\nKhông ạ. Khác nhau chủ yếu ở vân và mắt gỗ, độ cứng cơ bản như nhau.\n\nAnh Chị cần tư vấn sàn gỗ sồi, liên hệ Zalo **0989.200.759**."
+  },
+  {
     "slug": "chi-phi-lat-san-go-tu-nhien-tron-goi",
     "title": "Chi Phí Lát Sàn Gỗ Tự Nhiên Trọn Gói Gồm Những Khoản Nào? Cách Tính Theo Diện Tích",
     "description": "Chi phí lát sàn gỗ tự nhiên không chỉ là tiền ván: còn hao hụt cắt, xốp lót, len chân tường, nẹp, vận chuyển và công thợ. Cách tính từng khoản theo diện tích để dự toán không bị phát sinh.",
